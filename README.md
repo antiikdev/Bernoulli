@@ -5,7 +5,7 @@ risk and the differences between arithmetic and geometric means.
 
 ## Background
 
-The project was inspired by Mark Spitznagel's *Safe Haven* (2021),
+The project was inspired by Mark Spitznagel's *Safe Haven* (2021) and
 Daniel Bernoulli's work on risk and the St. Petersburg paradox.
 
 I developed it out of personal interest in mathematics, uncertainty and
@@ -32,6 +32,9 @@ experiments and personal interests.
 
 It is not actively maintained, and its calculations should not be relied upon for
 financial or scientific purposes.
+
+Generated build artefacts and local development environment files were removed in
+December 2026 before archiving. The original source code and its known limitations have been preserved.
 
 ## Licence
 
